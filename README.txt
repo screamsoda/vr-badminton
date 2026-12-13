@@ -1,2 +1,2 @@
-VR Badminton 1.0 — WebXR prototype
-Host index.html on an HTTPS static host (e.g. GitHub Pages). Open that URL in Meta Quest Browser, select difficulty and handedness, then Enter VR. Trigger or pinch to serve. Swing the virtual racket. Exit immersive mode to change settings or restart. Desktop mouse mode is available for preview. Internet access is needed for the Three.js CDN. Clear your physical play area and use the Quest boundary. This prototype has not been tested on physical Quest hardware. Hand tracking is experimental; controller input is the primary mode. Simplified shuttle physics and AI, not a regulation simulator.
+VR Badminton 2.0
+Host index.html over HTTPS. Quest: Enter VR, trigger to serve, grip or face button to open menu, point and trigger to select. Grip angle adjustable in menu. Physical headset testing pending.
