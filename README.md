@@ -1,6 +1,6 @@
-# VR Badminton — Version 8.0
+# VR Badminton — Version 9.0
 
-WebXR singles game for Meta Quest 3. Upload index.html and README.md to the root of your existing HTTPS GitHub Pages repository. Open with ?v=8.0. Three.js loads from jsDelivr; internet required.
+WebXR singles game for Meta Quest 3. Upload index.html and README.md to the root of your existing HTTPS GitHub Pages repository. Open with ?v=9.0. Three.js loads from jsDelivr; internet required.
 
 ## Controls
 Select difficulty and hand. Enter VR; trigger or pinch to serve. Swing to return. Grip or A/B/X/Y opens the menu: restart, resume, difficulty, practice, calibration, court pose, exit. Calibration saves locally. Court pose supports gaze alignment and pitch/yaw/roll. Use small swings when reclining. Desktop mouse and click practice retained. Match to 21, win by two, cap 30.
@@ -29,3 +29,9 @@ Procedural avatars and estimated joints; tracking beyond anatomical reach can se
 - Synthesized impact sound on human and AI contact; audio unlocked on user interaction.
 - Racket hidden while VR menu is open; controller laser and endpoint show selection direction. Racket restored on resume.
 - Quest hardware testing pending.
+
+## v9.0 changes
+- Additional +90° neutral rotation about court Z (XY plane); saved v8 calibration is not loaded. Use Roll adjustments if the opposite sign is needed.
+- Adaptive swept collision samples interpolated racket grip position and quaternion, and shuttle position, with cork tolerance. No minimum normal-speed gate. Tracking discontinuities suppress hits.
+- Retains 45% outgoing velocity multiplier, impact audio and menu pointer.
+- Physical Quest testing pending; sampled collision is approximate, not exact continuous collision detection.
