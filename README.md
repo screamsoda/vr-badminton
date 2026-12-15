@@ -1,11 +1,11 @@
-# VR Badminton — Version 6.0
+# VR Badminton — Version 7.0
 
-WebXR singles game for Meta Quest 3. Upload index.html and README.md to the root of your existing HTTPS GitHub Pages repository. Open with ?v=6.0. Three.js loads from jsDelivr; internet required.
+WebXR singles game for Meta Quest 3. Upload index.html and README.md to the root of your existing HTTPS GitHub Pages repository. Open with ?v=7.0. Three.js loads from jsDelivr; internet required.
 
 ## Controls
 Select difficulty and hand. Enter VR; trigger or pinch to serve. Swing to return. Grip or A/B/X/Y opens the menu: restart, resume, difficulty, practice, calibration, court pose, exit. Calibration saves locally. Court pose supports gaze alignment and pitch/yaw/roll. Use small swings when reclining. Desktop mouse and click practice retained. Match to 21, win by two, cap 30.
 
-## Changes in 6.0
+## Changes in 7.0
 - Explicit rig transform for XR head position; refresh camera before avatar update.
 - Arm and leg endpoints constrained to anatomical reach before solving joints.
 - AI predicts reachable intercepts and moves in X and Z; racket follows a bounded hand target.
@@ -15,3 +15,10 @@ Select difficulty and hand. Enter VR; trigger or pinch to serve. Swing to return
 
 ## Limitations
 Procedural avatars and estimated joints; tracking beyond anatomical reach can separate the virtual hand from the tracked racket. AI contact uses a spherical approximation, not exact string-plane collision. Hand tracking experimental. No physical Quest testing; no native APK. FPS measures render loop. Syntax validation is not gameplay validation.
+
+## v7.0 corrections
+- Head pose uses raw WebXR viewer pose transformed once through the rig. Menu follows the head orientation when opened.
+- Hold controller like a gun facing the net on entry or Reset grip; neutral face is perpendicular to net. Old calibration is not loaded.
+- AI uses numerical drag/gravity trajectory aiming to land inside the opposite court; no return if no valid trajectory is found.
+- Human impacts remain physical and may go out or into the net.
+- Quest hardware validation pending.
